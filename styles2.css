@@ -1,0 +1,65 @@
+:root {
+  --rojo: red;
+  --azul-nautico: #2B3A42;
+  --blanco: #FFFFFF;
+  --morado: purple;
+}
+
+/* Fondo general */
+body {
+  color: var(--blanco);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 10%;
+  /* Pattern from https://www.heropatterns.com/ */
+  background-color: #DFDBE5;
+  background-color: #2b3a42;
+  background-color: #2b3a42;
+  font-size: 16px;
+}
+
+/* Títulos */
+.titulo {
+  text-align: center;
+  border-bottom: 2px solid var(--rojo);
+  padding-bottom: 8px;
+  margin-top: 40px;
+  font-size: 2em;
+}
+.sub {
+  text-align: center;
+  padding-bottom: 8px;
+  margin-top: 40px;
+  font-size: 2em;
+}
+
+.titulo::first-letter {
+  color: var(--blanco);
+}
+
+/* Párrafos */
+.parrafo {
+  text-align: justify;
+  font-size: 1.05em;
+  margin-bottom: 20px;
+}
+
+.enlace {
+  display: block;              
+  text-align: center;           
+  color: var(--blanco);        
+  font-size: 1.3em;            
+  font-weight: bold;           
+  text-decoration: none;       
+  margin: 20px 0;          
+}
+
+.enlace:hover {
+  color: var(--verde-nautico); /* cambia de color al pasar el mouse */
+  text-shadow: 0 0 10px rgba(32,193,165,0.6); /* brillo suave */
+}
+
+.centrar{
+  text-align: center;
+}
